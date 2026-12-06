@@ -583,9 +583,6 @@
 										class="flex items-center justify-between gap-2"
 									>
 										{project.name}
-										<ArrowUpRightIcon
-											class="size-4 shrink-0"
-										/>
 									</Card.Title>
 									<Card.Description>
 										{project.description}
