@@ -157,7 +157,31 @@
 	];
 
 	// Placeholder: replace with your projects. An empty list hides the section.
-	const projects = [];
+	const projects = [
+		{
+			name: "Mug Club",
+			description:
+				"Designed and implemented a coffee rewards app for the Bon Appetite Management Company at Carleton College.  Boosted Bon Appetite's coffee sales profits while decreasing their overall paper cup waste.",
+			skills: ["iOS", "Swift", "PostgreSQL"],
+		},
+		{
+			name: "Homelab",
+			description:
+				"Self hosted Kubernetes environment serving as my Infrastructure-as-code and CI/CD control plane.",
+			skills: [
+				"Go",
+				"Bash",
+				"Kubernetes",
+				"Helm",
+				"Temporal",
+				"Prometheus",
+				"Argo",
+				"Ansible",
+				"Gitea",
+				"Grafana",
+			],
+		},
+	];
 
 	// Placeholder: replace with your awards. An empty list hides the section.
 	const awards = [
@@ -208,6 +232,9 @@
 		Jenkins: "jenkins",
 		iOS: "ios",
 		Docker: "docker",
+		Ansible: "ansible",
+		Gitea: "gitea",
+		Bash: "gnubash",
 	};
 
 	const posts = [
@@ -564,41 +591,45 @@
 										{project.description}
 									</Card.Description>
 								</Card.Header>
-								<Card.Content class="flex flex-wrap gap-2">
-									{#each project.skills as skill (skill)}
-										<Badge
-											variant="outline"
-											class="h-7 gap-1.5"
-										>
-											{#if skill == "Java"}
-												<span
-													clAss="rounded-sm bg-white p-0.5"
-												>
-													<img
-														src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQClSrSy94fg7Y6VBv-HfVvCjzl17kfQTea2fOVE5oDAuSUA4wrpvxTEMY&s=10
+								<Card.Content
+									class="flex flex-col flex-wrap gap-2"
+								>
+									<div class="flex flex-wrap gap-2">
+										{#each project.skills as skill (skill)}
+											<Badge
+												variant="outline"
+												class="h-7 gap-1.5"
+											>
+												{#if skill == "Java"}
+													<span
+														clAss="rounded-sm bg-white p-0.5"
+													>
+														<img
+															src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQClSrSy94fg7Y6VBv-HfVvCjzl17kfQTea2fOVE5oDAuSUA4wrpvxTEMY&s=10
 
 												]}"
-														alt=""
-														class="size-3.5"
-													/>
-												</span>
-											{:else if logos[skill]}
-												<!-- White backing keeps dark logos visible in dark mode -->
-												<span
-													class="rounded-sm bg-white p-0.5"
-												>
-													<img
-														src="https://cdn.simpleicons.org/{logos[
-															skill
-														]}"
-														alt=""
-														class="size-3.5"
-													/>
-												</span>
-											{/if}
-											{skill}
-										</Badge>
-									{/each}
+															alt=""
+															class="size-3.5"
+														/>
+													</span>
+												{:else if logos[skill]}
+													<!-- White backing keeps dark logos visible in dark mode -->
+													<span
+														class="rounded-sm bg-white p-0.5"
+													>
+														<img
+															src="https://cdn.simpleicons.org/{logos[
+																skill
+															]}"
+															alt=""
+															class="size-3.5"
+														/>
+													</span>
+												{/if}
+												{skill}
+											</Badge>
+										{/each}
+									</div>
 								</Card.Content>
 							</Card.Root>
 						</a>
