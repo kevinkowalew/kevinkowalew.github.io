@@ -21,11 +21,11 @@
 
 	const profile = {
 		name: "Kevin Kowalewski",
-		initials: "YN",
+		initials: "KK",
 		avatar: "/images/avatar.jpeg",
 		role: "Software Engineer",
 		tagline:
-			"Software engineer with 8 years of industry experience building distributed systems at scale.  Outside of work, I enjoy spending time with my dog, playing guitar and exercising. ",
+			"A software engineer with 8 years of industry experience building distributed systems at scale.  Outside of work, I enjoy spending time with my dog, playing guitar and exercising.",
 		email: "kowalewski.ke@gmail.com",
 		links: [
 			{ label: "GitHub", href: "https://github.com/kevinkowalew" },
@@ -223,8 +223,8 @@
 	];
 
 	const nav = [
-		{ label: "Education", href: "#education" },
 		{ label: "Experience", href: "#experience" },
+		{ label: "Education", href: "#education" },
 		...(projects.length ? [{ label: "Projects", href: "#projects" }] : []),
 		...(awards.length ? [{ label: "Awards", href: "#awards" }] : []),
 		...(posts.length ? [{ label: "Blog", href: "#blog" }] : []),
